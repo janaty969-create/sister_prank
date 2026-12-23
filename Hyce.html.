@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyce's Important Question ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    text-align: center;
+    overflow: hidden;
+}
+
+.container {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 25px;
+    width: 85%;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #ff3864;
+}
+
+p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    line-height: 1.5;
+}
+
+button {
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#yes {
+    background: #ff3864;
+    color: white;
+    margin: 15px;
+}
+
+#no {
+    background: #444;
+    color: white;
+    position: absolute;
+    margin: 15px;
+}
+
+#message {
+    color: #ff3864;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🚨 HYCE, BE HONEST! ❤️</h1>
+
+    <p>
+        Do you agree that Lisa is always right,
+        even when she's wrong? 😂❤️
+    </p>
+
+    <button id="yes" onclick="sayYes()">YES ❤️</button>
+    <button id="no" onmouseover="runAway()" ontouchstart="runAway()">NO 😭</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+function sayYes() {
+    document.getElementById("message").innerHTML =
+    "WISE MAN! 😂❤️ Your relationship survival instincts are excellent. Your lifetime boyfriend contract has been renewed! 💍";
+}
+
+function runAway() {
+    const noButton = document.getElementById("no");
+
+    const maxX = window.innerWidth - noButton.offsetWidth - 20;
+    const maxY = window.innerHeight - noButton.offsetHeight - 20;
+
+    noButton.style.left = Math.random() * Math.max(0, maxX) + "px";
+    noButton.style.top = Math.random() * Math.max(0, maxY) + "px";
+}
+</script>
+
+
+</body>
+</html>
