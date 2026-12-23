@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>A Little Question 👀</title>
+<style>
+body {
+  background: pink;
+  font-family: Arial;
+  text-align: center;
+  padding-top: 150px;
+}
+h1 { color: #d6336c; }
+button {
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  cursor: pointer;
+}
+#yes { background: #ff4081; color: white; }
+#no {
+  background: grey;
+  color: white;
+  position: absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Are you pregnant? 👀🤰</h1>
+<p>Be honest with me! 😂</p>
+
+<button id="yes" onclick="alert('I KNEW ITTT!!! 😭😂❤️')">YES</button>
+<button id="no">NO</button>
+
+<script>
+const no = document.getElementById("no");
+
+function moveNo() {
+  no.style.left = Math.random() * (window.innerWidth - 100) + "px";
+  no.style.top = Math.random() * (window.innerHeight - 60) + "px";
+}
+
+no.addEventListener("mouseover", moveNo);
+no.addEventListener("touchstart", moveNo);
+no.addEventListener("click", moveNo);
+</script>
+
+</body>
+</html>
